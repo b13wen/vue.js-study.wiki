@@ -1,5 +1,6 @@
 Vue实例
 	1、构造器
+
 		1)每个Vue.js应用都是通过构造函数vue创建一个vue的根实例启动的
 			var vm = new Vue({
 				//选项
